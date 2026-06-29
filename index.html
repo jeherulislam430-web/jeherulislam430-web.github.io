@@ -1,28 +1,23 @@
-<iframe
-srcdoc='
 <!DOCTYPE html>
 <html>
 <head>
 <style>
 body{
 margin:0;
-display:flex;
-justify-content:center;
-align-items:center;
-height:100vh;
 background:transparent;
+text-align:center;
 }
 
-.btn{
+.blink-btn{
+display:inline-block;
 padding:15px 35px;
 background:#ff0000;
-color:white;
+color:#fff;
 font-size:22px;
 font-weight:bold;
 text-decoration:none;
 border-radius:8px;
 animation:blink 1s infinite;
-font-family:Arial,sans-serif;
 }
 
 @keyframes blink{
@@ -32,13 +27,13 @@ font-family:Arial,sans-serif;
 }
 </style>
 </head>
+
 <body>
-<a class="btn" href="https://hcservices.ecourts.gov.in/ecourtindiaHC/cases/case_no.php?state_cd=6&dist_cd=1&court_code=1&stateNm=Assam#" target="_blank">
+
+<a class="blink-btn"
+href="https://hcservices.ecourts.gov.in/ecourtindiaHC/cases/case_no.php?state_cd=6&dist_cd=1&court_code=1&stateNm=Assam#">
 DOWNLOAD PDF
 </a>
+
 </body>
-</html>'
-width="100%"
-height="100"
-style="border:none;">
-</iframe>
+</html>
